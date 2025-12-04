@@ -1,0 +1,50 @@
+# Dependencies
+node_modules
+npm-debug.log
+pnpm-debug.log
+yarn-error.log
+
+# Build output
+dist
+
+# Environment files (will be mounted or passed as env vars)
+.env
+.env.local
+.env.*.local
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Testing
+coverage
+.nyc_output
+test
+*.spec.ts
+*.e2e-spec.ts
+
+# Documentation
+README.md
+*.md
+GRAPHQL_EXAMPLES.md
+
+# Misc
+.DS_Store
+*.log
+tsconfig.build.tsbuildinfo
+schema(1).graphql
+introspectionSchema.json
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
+
