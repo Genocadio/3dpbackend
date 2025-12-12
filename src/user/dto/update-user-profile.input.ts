@@ -24,3 +24,4 @@ export class UpdateUserProfileInput {
   roleInOrganization?: string;
 }
 
+
